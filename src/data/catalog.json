@@ -1,6 +1,63 @@
 {
   "projects": [
     {
+      "id": "jackwio-file-sync-windows",
+      "name": "file-sync-windows",
+      "description": "Repository file-sync-windows",
+      "repo": "Jackwio/file-sync-windows",
+      "stacks": [
+        "rust"
+      ],
+      "topics": [],
+      "tags": [],
+      "links": [],
+      "repoUrl": "https://github.com/Jackwio/file-sync-windows",
+      "repoMeta": {
+        "stars": 0,
+        "forks": 0,
+        "updatedAt": "2026-11-29T13:01:50Z"
+      },
+      "issues": []
+    },
+    {
+      "id": "jackwio-file-sync-macos",
+      "name": "file-sync-macos",
+      "description": "Repository file-sync-macos",
+      "repo": "Jackwio/file-sync-macos",
+      "stacks": [
+        "rust"
+      ],
+      "topics": [],
+      "tags": [],
+      "links": [],
+      "repoUrl": "https://github.com/Jackwio/file-sync-macos",
+      "repoMeta": {
+        "stars": 0,
+        "forks": 0,
+        "updatedAt": "2026-11-29T06:26:02Z"
+      },
+      "issues": []
+    },
+    {
+      "id": "jackwio-gh-clone",
+      "name": "gh-clone",
+      "description": "Repository gh-clone",
+      "repo": "Jackwio/gh-clone",
+      "stacks": [
+        "rust"
+      ],
+      "topics": [],
+      "tags": [],
+      "links": [],
+      "repoUrl": "https://github.com/Jackwio/gh-clone",
+      "repoMeta": {
+        "stars": 0,
+        "forks": 0,
+        "updatedAt": "2026-11-29T03:25:00Z"
+      },
+      "issues": []
+    },
+    {
       "id": "jackwio-food-map",
       "name": "food-map",
       "description": "Repository food-map",
@@ -568,7 +625,7 @@
           "title": "GitHub Trending Repo",
           "state": "OPEN",
           "labels": [],
-          "updatedAt": "2026-11-27T14:30:45Z",
+          "updatedAt": "2026-11-30T14:31:26Z",
           "url": "https://github.com/Jackwio/GitHubClaw/issues/7"
         },
         {
@@ -3603,5 +3660,5 @@
       ]
     }
   ],
-  "syncedAt": "2026-11-28T12:38:21.717Z"
+  "syncedAt": "2026-11-30T14:47:10.596Z"
 }
